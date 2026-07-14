@@ -1,0 +1,8 @@
+Name,Department,Age,Salary,Experience,City,Joining_Date,Senior,bonus,Age_Group
+FRANK,finance,40.0,90000.0,15,Mumbai,2010-05-12,Yes,9000.0,Adult
+HELEN,it,31.0,75000.0,6,Bangalore,2019-04-25,Yes,7500.0,Adult
+BOB,it,30.0,70000.0,5,Mumbai,2020-06-10,No,7000.0,Adult
+CHARLIE,finance,28.0,65000.0,3,Bangalore,2021-03-18,No,6500.0,Young
+GRACE,marketing,29.0,60000.0,4,Delhi,2021-08-30,No,6000.0,Young
+JACK,Human_Resource,27.0,55000.0,1,Delhi,2024-01-05,No,5500.0,Young
+ALICE,Human_Resource,25.0,50000.0,2,Delhi,2022-01-15,No,5000.0,Young
